@@ -5,9 +5,9 @@
   "version": "1.8.0",
   "private": false,
   "scripts": {
-    "dev": "vite",
-    "start": "vite preview",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "start": "node init && vite preview",
+    "build": "node init && vite build",
     "lint": "eslint \"src/**/*.{js,jsx,ts,tsx}\"",
     "lint:fix": "eslint --fix \"src/**/*.{js,jsx,ts,tsx}\"",
     "prettier": "prettier --write \"src/**/*.{js,jsx,ts,tsx}\"",
@@ -15,7 +15,7 @@
     "re:start": "yarn rm:all && yarn install && yarn dev",
     "re:build": "yarn rm:all && yarn install && yarn build",
     "re:build-npm": "npm run rm:all && npm install && npm run build",
-    "dev:host": "vite --host",
+    "dev:host": "node init && vite --host",
     "vite:start": "vite",
     "vite:build": "vite build"
   },
